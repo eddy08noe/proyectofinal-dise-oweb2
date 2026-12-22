@@ -1,0 +1,30 @@
+[
+  {
+    "archivo": "01-analisis.png",
+    "titulo": "Anexo A. Análisis del proyecto con OpenCode",
+    "prompt": "analiza el proyecto y dime como funciona",
+    "resultado": "OpenCode describe la estructura de Vue, Node y la conexión con Ollama."
+  },
+  {
+    "archivo": "02-menu.png",
+    "titulo": "Anexo B. Adaptación al menú de restaurante",
+    "prompt": "Se solicitó cambiar el flujo a un restaurante con consultas de precio y tiempo a la mesa. El mensaje completo aparece en la captura.",
+    "resultado": "El agente propone consultar los datos desde el backend y reservar Ollama para redactar. La sesión muestra acciones de escritura y edición."
+  },
+  {
+    "archivo": "03-origen.png",
+    "titulo": "Anexo C. Diagnóstico de consultas",
+    "prompt": "actualmente el proyecto se esta ejecutando pero cuando intento consultar el precio me sale que origen no autorizado por que?",
+    "resultado": "OpenCode identifica la validación de origen en las solicitudes y muestra acciones de revisión y edición del backend."
+  },
+  {
+    "archivo": "04-ollama.png",
+    "titulo": "Anexo D. Modelo activo en Ollama",
+    "resultado": "El comando ollama ps muestra qwen-coder-eddynoe:latest en ejecución mediante CPU."
+  },
+  {
+    "archivo": "05-ollama-list.png",
+    "titulo": "Anexo E. Modelos instalados en Ollama",
+    "resultado": "El comando ollama list muestra qwen-coder-eddynoe:latest y el modelo base qwen2.5-coder:1.5b."
+  }
+]

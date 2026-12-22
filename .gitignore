@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/*.json
+data/*.tmp
+*.log
+.env
+tmp/
+*.zip
